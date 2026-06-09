@@ -1,0 +1,8 @@
+Linux codespaces-1ae733 6.8.0-1052-azure #58~22.04.1-Ubuntu SMP Thu Mar 26 05:02:21 UTC 2026 x86_64 x86_64 x86_64 GNU/Linu
+Muestra los detalles del sistema operativo
+
+codespace
+Nombre del usuario con el que estoy conectada
+
+Es util conocer la informcion del sistema porque por medio de este podemos saber si los recursos , version de linux y sus permisos son los corretos 
+para ejecutar la aplicacion de forma segura 

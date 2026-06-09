@@ -1,0 +1,6 @@
+5 prácticas de seguridad que deberían aplicarse en una plataforma digital comunitaria, por ejemplo:
+Gestion de identidad
+Cifrado de extremo a extremo 
+Control de privacidad visible
+Políticas claras de uso
+Verificación de usuarios
